@@ -1,0 +1,66 @@
+[
+    {
+        "name": "Study",
+        "duration": 110
+    },
+    {
+        "name": "Project",
+        "duration": 90
+    },
+    {
+        "name": "Study",
+        "duration": 105
+    },
+    {
+        "name": "Skill development",
+        "duration": 100
+    },
+    {
+        "name": "Project",
+        "duration": 95
+    },
+    {
+        "name": "study",
+        "duration": 120
+    },
+    {
+        "name": "Skill development",
+        "duration": 60
+    },
+    {
+        "name": "Language Development",
+        "duration": 30
+    },
+    {
+        "name": "Project",
+        "duration": 94
+    },
+    {
+        "name": "Study",
+        "duration": 105
+    },
+    {
+        "name": "sleep",
+        "duration": 90
+    },
+    {
+        "name": "Evalify",
+        "duration": 90
+    },
+    {
+        "name": "Project",
+        "duration": 90
+    },
+    {
+        "name": "play",
+        "duration": 60
+    },
+    {
+        "name": "Study",
+        "duration": 104
+    },
+    {
+        "name": "Evalify",
+        "duration": 87
+    }
+]
